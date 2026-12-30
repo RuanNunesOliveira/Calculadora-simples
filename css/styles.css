@@ -34,7 +34,7 @@ body {
 
 .calculadora {
     background-color: var(--main-color);
-    border: 0.8cqw solid var(--black);
+    border: 1cqw solid var(--black);
     box-shadow:3px 4px 10px var(--black);
     border-radius: 4cqw;
     margin:0 auto;
@@ -70,9 +70,7 @@ body {
         .piscando {
             animation: piscar 1s infinite;
         }  
-    }
-
- 
+    } 
 }
 
 .teclas {
@@ -108,14 +106,13 @@ body {
     }
 
 }
-
 .btn1 {
     color: var(--black);
-    background-color: var(--white);
-}
+    background-color: var(--orange);
+}  
 .btn2 {
     color: var(--black);
-    background-color: var(--orange);
+    background-color: var(--white);
 }
 .btn3 {
     color: var(--black);
