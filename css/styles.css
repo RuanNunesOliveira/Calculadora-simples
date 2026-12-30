@@ -107,15 +107,18 @@ body {
     }
 
 }
+
 .btn1 {
     color: var(--black);
     background-color: var(--orange);
 }
+
 .btn1 {
     color: var(--black);
-    background-color: var(--white)
+    background-color: var(--white);
 }
+
 .btn3 {
     color: var(--black);
-    background-color: var(--cinza)
+    background-color: var(--cinza);
 }
