@@ -110,14 +110,12 @@ body {
 
 .btn1 {
     color: var(--black);
-    background-color: var(--orange);
-}
-
-.btn1 {
-    color: var(--black);
     background-color: var(--white);
 }
-
+.btn2 {
+    color: var(--black);
+    background-color: var(--orange);
+}
 .btn3 {
     color: var(--black);
     background-color: var(--cinza);
